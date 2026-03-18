@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#efece2"/>
+  <rect x="48" y="48" width="1184" height="624" rx="24" fill="#fcfbf7" stroke="#3f4a3d" stroke-width="4"/>
+  <text x="96" y="118" fill="#253022" font-family="Georgia, serif" font-size="42">Prompt Library Preview</text>
+  <text x="96" y="164" fill="#596557" font-family="Georgia, serif" font-size="24">Create prompt templates, manage metadata, and add new versions with tracked changes.</text>
+  <rect x="96" y="220" width="420" height="360" rx="18" fill="#edf1ea" stroke="#5d7362" stroke-width="2"/>
+  <rect x="560" y="220" width="592" height="360" rx="18" fill="#f6efe8" stroke="#8d7869" stroke-width="2"/>
+  <rect x="96" y="604" width="1056" height="26" rx="8" fill="#d6e1d1"/>
+  <text x="126" y="418" fill="#324334" font-family="Georgia, serif" font-size="28">Create template form</text>
+  <text x="592" y="418" fill="#6e594b" font-family="Georgia, serif" font-size="28">Existing templates and version history</text>
+</svg>

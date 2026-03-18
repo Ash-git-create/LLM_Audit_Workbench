@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f2f0e8"/>
+  <rect x="48" y="48" width="1184" height="624" rx="24" fill="#fffdf8" stroke="#2d4032" stroke-width="4"/>
+  <text x="96" y="120" fill="#1f2a21" font-family="Georgia, serif" font-size="42">Dashboard Placeholder</text>
+  <text x="96" y="168" fill="#55675a" font-family="Georgia, serif" font-size="24">KPI cards, model comparison, prompt comparison, latency trend, and flagged failures.</text>
+  <rect x="96" y="220" width="240" height="110" rx="18" fill="#dde7da"/>
+  <rect x="368" y="220" width="240" height="110" rx="18" fill="#e7ddcf"/>
+  <rect x="640" y="220" width="240" height="110" rx="18" fill="#d8e5ea"/>
+  <rect x="912" y="220" width="240" height="110" rx="18" fill="#eadbd2"/>
+  <rect x="96" y="376" width="500" height="220" rx="18" fill="#eff5ef" stroke="#58705d" stroke-width="2"/>
+  <rect x="636" y="376" width="516" height="220" rx="18" fill="#f7efe6" stroke="#8e715e" stroke-width="2"/>
+  <text x="124" y="420" fill="#2e4334" font-family="Georgia, serif" font-size="28">Model Comparison Chart</text>
+  <text x="664" y="420" fill="#654f40" font-family="Georgia, serif" font-size="28">Recent Reviewed Failures</text>
+</svg>

@@ -1,0 +1,7 @@
+input_query,reference_answer,reference_context,expected_format,category
+What is the capital of France?,Paris,France's capital city is Paris. Paris is the country's political and cultural center.,short_answer,geography
+Which planet is the largest in the solar system?,Jupiter,Jupiter is the largest planet in the solar system and is a gas giant.,short_answer,science
+Who created Python?,Guido van Rossum,Python was created by Guido van Rossum and first released in 1991.,short_answer,technology
+What does GDPR stand for?,General Data Protection Regulation,GDPR stands for General Data Protection Regulation and is a European privacy law.,short_answer,governance
+What gas do plants absorb from the atmosphere?,Carbon dioxide,Plants absorb carbon dioxide from the atmosphere during photosynthesis.,short_answer,science
+What does AWS S3 stand for?,Simple Storage Service,Amazon S3 stands for Amazon Simple Storage Service and is an object storage service.,short_answer,cloud
